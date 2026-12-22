@@ -1,16 +1,10 @@
 ## 👋 Eai, eu sou @marcio-lemes
-<blockquote>Meu nome é Márcio e eu tenho 20 anos. A razão de eu ter entrado no mundo da programação é que eu sempre gostei de desenvolver e oferecer soluções no meu dia-a-dia, então desde que eu me interessei pela área, estudo diariamente para aprimorar meu conhecimento e minhas habilidades. </blockquote>
+<blockquote>Meu nome é Márcio e eu tenho 21 anos. A razão de eu ter entrado no mundo da programação é que eu sempre gostei de desenvolver e oferecer soluções no meu dia-a-dia, então desde que eu me interessei pela área, estudo diariamente para aprimorar meu conhecimento e minhas habilidades. </blockquote>
 
-- 👀 Meu objetivo é de colaborar em projetos relacionados à RPA e IA usando Python. 
-- 🌱 Atualmente estou focando em aprimorar minhas habilidades back-end me especializando em Python e API REST.
+- 👀 Meu objetivo é de colaborar em projetos relacionados à ITSM e IA. 
+- 🌱 Atualmente estou focando em aprimorar minhas habilidades back-end me especializando em integrações de sistemas com API Rest.
 - 💞️ Sou muito dedicado em tudo que me disponho a fazer.
 - 📫 Como entrar em contato comigo: devmarciolemes@gmail.com.
-
-##   
-<div>
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=marcio-lemes&count_private=true&show_icons=true&theme=tokyonight"/>
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=marcio-lemes&layout=compact&theme=tokyonight"/>  
-</div>
 
 ## Tecnologias que uso
 <div style='display: inline_block align-items: center'>
